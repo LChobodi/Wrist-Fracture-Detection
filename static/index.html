@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wrist Abnormality &amp; Fracture Detector</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #111827;
+      --panel-alt: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --danger: #ef4444;
+      --warn: #f59e0b;
+      --ok: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      padding: 18px 28px;
+      border-bottom: 1px solid var(--border);
+      background: var(--panel);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+    .status-pill {
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .status-pill.ready { border-color: var(--ok); color: #86efac; }
+    .status-pill.error { border-color: var(--danger); color: #fca5a5; }
+    main {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 24px;
+    }
+    @media (max-width: 960px) {
+      main { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+      margin-top: 12px;
+    }
+    input[type="file"], select, textarea, input[type="number"] {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-alt);
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    textarea { resize: vertical; min-height: 72px; }
+    .check-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 10px;
+      margin-top: 6px;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.83rem;
+      color: var(--text);
+      margin: 0;
+      cursor: pointer;
+    }
+    .red-flag-box {
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      background: rgba(239, 68, 68, 0.08);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-top: 12px;
+    }
+    .red-flag-box .title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #fca5a5;
+      margin-bottom: 6px;
+    }
+    .range-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .range-row input[type="range"] { flex: 1; }
+    .range-val {
+      min-width: 44px;
+      text-align: right;
+      font-size: 0.85rem;
+      color: var(--accent);
+    }
+    button.primary {
+      width: 100%;
+      margin-top: 18px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #082f49;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    button.primary:hover { background: var(--accent-hover); }
+    button.primary:disabled { opacity: 0.5; cursor: not-allowed; }
+    .verdict-banner {
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+      background: var(--panel-alt);
+    }
+    .verdict-banner.danger { border-color: var(--danger); background: rgba(239, 68, 68, 0.12); }
+    .verdict-banner.warn { border-color: var(--warn); background: rgba(245, 158, 11, 0.12); }
+    .verdict-banner.ok { border-color: var(--ok); background: rgba(34, 197, 94, 0.12); }
+    .verdict-title { font-weight: 700; font-size: 1.05rem; }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .metric {
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .metric .k { font-size: 0.78rem; color: var(--muted); }
+    .metric .v { font-size: 1.15rem; font-weight: 700; margin-top: 2px; }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-alt);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #082f49;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .viewer {
+      background: #020617;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .viewer img {
+      max-width: 100%;
+      max-height: 520px;
+      object-fit: contain;
+    }
+    .guidance-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+    }
+    .guidance-list li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Wrist Abnormality &amp; Fracture Detector (v2 Dual-Model)</h1>
+    <div id="modelStatus" class="status-pill">Checking models...</div>
+  </header>
+
+  <main>
+    <!-- Left Column: X-Ray Upload + Patient Symptoms & History -->
+    <section class="card">
+      <h2>1. Wrist X-Ray &amp; Model Settings</h2>
+      <form id="predictForm">
+        <label for="xrayFile">Upload Wrist X-Ray (JPG / PNG)</label>
+        <input id="xrayFile" type="file" accept="image/*" required />
+
+        <label>Fracture Confidence Threshold (<span id="fxConfVal">0.47</span>)</label>
+        <div class="range-row">
+          <input id="fxConf" type="range" min="0.10" max="0.90" step="0.01" value="0.47" />
+        </div>
+
+        <label>Heatmap Opacity (<span id="opacityVal">0.50</span>)</label>
+        <div class="range-row">
+          <input id="opacity" type="range" min="0.10" max="0.90" step="0.05" value="0.50" />
+        </div>
+
+        <h2 style="margin-top: 22px;">2. Patient Symptoms &amp; History</h2>
+
+        <label for="ageGroup">Age Group</label>
+        <select id="ageGroup">
+          <option value="Child (under 18)">Child (under 18)</option>
+          <option value="Adult (18-49)" selected>Adult (18-49)</option>
+          <option value="Adult (50 or over)">Adult (50 or over)</option>
+        </select>
+
+        <label for="bone">Suspected Bone / Region</label>
+        <select id="bone">
+          <option value="Radius (wrist end)">Radius (wrist end)</option>
+          <option value="Ulna">Ulna</option>
+          <option value="Radius and ulna">Radius and ulna</option>
+          <option value="Scaphoid">Scaphoid</option>
+          <option value="Other wrist (carpal) bone">Other wrist (carpal) bone</option>
+          <option value="Not sure">Not sure</option>
+        </select>
+
+        <label for="severity">Clinical Severity</label>
+        <select id="severity">
+          <option value="Mild: hairline or buckle, bone in position">Mild: hairline or buckle, bone in position</option>
+          <option value="Moderate: displaced, realigned without surgery">Moderate: displaced, realigned without surgery</option>
+          <option value="Severe: unstable, into the joint, several pieces, or operated on">Severe: unstable / intra-articular / operated</option>
+        </select>
+
+        <label for="healingStage">Healing / Rehabilitation Stage</label>
+        <select id="healingStage">
+          <option value="0. Not treated yet">0. Not treated yet</option>
+          <option value="1. In a cast or fixed splint">1. In a cast or fixed splint</option>
+          <option value="2. Cleared to start moving the wrist">2. Cleared to start moving the wrist</option>
+          <option value="3. Cleared to stretch">3. Cleared to stretch</option>
+          <option value="4. Healed and cleared to strengthen">4. Healed and cleared to strengthen</option>
+        </select>
+
+        <label for="injuryMechanism">Injury Mechanism</label>
+        <select id="injuryMechanism">
+          <option value="Fall on outstretched hand (FOOSH)">Fall on outstretched hand (FOOSH)</option>
+          <option value="Direct blow / crush">Direct blow / crush</option>
+          <option value="Sports / twisting injury">Sports / twisting injury</option>
+          <option value="No clear trauma / chronic pain">No clear trauma / chronic pain</option>
+          <option value="Not specified">Not specified</option>
+        </select>
+
+        <label>Pain Score (0–10): <span id="painVal">5</span>/10</label>
+        <div class="range-row">
+          <input id="painScore" type="range" min="0" max="10" step="1" value="5" />
+        </div>
+
+        <label>Current Symptoms</label>
+        <div class="check-grid" id="symptomsGrid">
+          <label class="check-item"><input type="checkbox" value="Wrist pain" checked /> Wrist pain</label>
+          <label class="check-item"><input type="checkbox" value="Swelling" /> Swelling</label>
+          <label class="check-item"><input type="checkbox" value="Bruising" /> Bruising</label>
+          <label class="check-item"><input type="checkbox" value="Limited movement" /> Limited movement</label>
+          <label class="check-item"><input type="checkbox" value="Snuffbox tenderness" /> Snuffbox tenderness</label>
+          <label class="check-item"><input type="checkbox" value="Deformity" /> Deformity</label>
+        </div>
+
+        <div class="red-flag-box">
+          <div class="title">Red-Flag Symptoms (Urgent Check)</div>
+          <div class="check-grid" id="redFlagsGrid">
+            <label class="check-item"><input type="checkbox" value="Numbness / tingling" /> Numbness / tingling</label>
+            <label class="check-item"><input type="checkbox" value="Pale or cold fingers" /> Pale or cold fingers</label>
+            <label class="check-item"><input type="checkbox" value="Open wound over injury" /> Open wound</label>
+            <label class="check-item"><input type="checkbox" value="Cannot move fingers" /> Cannot move fingers</label>
+          </div>
+        </div>
+
+        <label for="patientHistory">Patient Medical History &amp; Notes</label>
+        <textarea id="patientHistory" placeholder="e.g., Prior wrist fracture, osteoporosis, diabetes, anticoagulants, onset time..."></textarea>
+
+        <button id="submitBtn" class="primary" type="submit">Analyze X-Ray &amp; Patient Details</button>
+      </form>
+    </section>
+
+    <!-- Right Column: Results & Visuals -->
+    <section class="card">
+      <h2>Analysis Results</h2>
+      <div id="verdictBanner" class="verdict-banner">
+        <div class="verdict-title" id="verdictTitle">Awaiting X-Ray</div>
+        <div id="verdictText" style="font-size: 0.9rem; color: var(--muted);">
+          Upload a wrist X-ray and enter patient symptoms/history on the left to run both models.
+        </div>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric">
+          <div class="k">Abnormality (mura_wrist_v2)</div>
+          <div class="v" id="abProb">—</div>
+        </div>
+        <div class="metric">
+          <div class="k">Fracture Boxes (best.pt)</div>
+          <div class="v" id="fxBoxes">—</div>
+        </div>
+        <div class="metric">
+          <div class="k">CAM / Box Overlap</div>
+          <div class="v" id="overlapVal">—</div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-view="combined">Combined (CAM + Boxes)</button>
+        <button class="tab-btn" data-view="heatmap">Grad-CAM Heatmap</button>
+        <button class="tab-btn" data-view="boxes">Fracture Boxes</button>
+        <button class="tab-btn" data-view="original">Original (8-bit)</button>
+      </div>
+
+      <div class="viewer">
+        <img id="resultImg" alt="X-Ray analysis preview" style="display:none;" />
+        <span id="placeholderText" style="color: var(--muted); font-size: 0.9rem;">No image analyzed yet</span>
+      </div>
+
+      <div id="clinicalSection" style="margin-top: 18px; display: none;">
+        <h2>Knowledge-Base Treatment &amp; Physiotherapy</h2>
+        <div id="safetyAlert" class="verdict-banner danger" style="display:none; margin-bottom:12px;"></div>
+        <div id="kbMeta" style="font-size:0.85rem; color:var(--muted); margin-bottom:10px;"></div>
+
+        <h3 style="font-size:0.95rem; margin:12px 0 6px; color:var(--accent);">Treatment Suggestions</h3>
+        <ul id="treatmentList" class="guidance-list"></ul>
+
+        <h3 style="font-size:0.95rem; margin:14px 0 6px; color:var(--accent);">Physiotherapy Exercises</h3>
+        <div id="exerciseList" style="display:grid; gap:8px;"></div>
+
+        <h3 style="font-size:0.95rem; margin:14px 0 6px; color:var(--accent);">Restrictions &amp; Reassessment</h3>
+        <ul id="restrictionList" class="guidance-list"></ul>
+
+        <h3 style="font-size:0.95rem; margin:14px 0 6px; color:var(--accent);">Clinical Notes &amp; Differentials</h3>
+        <ul id="guidanceList" class="guidance-list"></ul>
+
+        <p id="kbDisclaimer" style="font-size:0.78rem; color:var(--muted); margin-top:12px; border-top:1px solid var(--border); padding-top:8px;"></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const statusEl = document.getElementById("modelStatus");
+    const fxConf = document.getElementById("fxConf");
+    const opacity = document.getElementById("opacity");
+    const painScore = document.getElementById("painScore");
+    const form = document.getElementById("predictForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const resultImg = document.getElementById("resultImg");
+    const placeholderText = document.getElementById("placeholderText");
+
+    let currentImages = null;
+    let activeView = "combined";
+
+    fxConf.addEventListener("input", () => {
+      document.getElementById("fxConfVal").textContent = Number(fxConf.value).toFixed(2);
+    });
+    opacity.addEventListener("input", () => {
+      document.getElementById("opacityVal").textContent = Number(opacity.value).toFixed(2);
+    });
+    painScore.addEventListener("input", () => {
+      document.getElementById("painVal").textContent = painScore.value;
+    });
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeView = btn.dataset.view;
+        if (currentImages && currentImages[activeView]) {
+          resultImg.src = currentImages[activeView];
+        }
+      });
+    });
+
+    async function checkHealth() {
+      try {
+        const res = await fetch("/api/health");
+        const data = await res.json();
+        if (data.loaded) {
+          statusEl.textContent = `Models Ready (${data.device}) | AB thresh: ${data.ab_threshold.toFixed(3)}`;
+          statusEl.className = "status-pill ready";
+        } else {
+          statusEl.textContent = data.ab_error || data.fx_error || "Models not loaded";
+          statusEl.className = "status-pill error";
+        }
+      } catch (err) {
+        statusEl.textContent = "Backend unreachable";
+        statusEl.className = "status-pill error";
+      }
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const fileInput = document.getElementById("xrayFile");
+      if (!fileInput.files.length) return;
+
+      const symptoms = Array.from(document.querySelectorAll("#symptomsGrid input:checked"))
+        .map((c) => c.value)
+        .join(", ");
+      const redFlags = Array.from(document.querySelectorAll("#redFlagsGrid input:checked"))
+        .map((c) => c.value)
+        .join(", ");
+
+      const fd = new FormData();
+      fd.append("file", fileInput.files[0]);
+      fd.append("fx_conf", fxConf.value);
+      fd.append("opacity", opacity.value);
+      fd.append("age_group", document.getElementById("ageGroup").value);
+      fd.append("bone", document.getElementById("bone").value);
+      fd.append("severity", document.getElementById("severity").value);
+      fd.append("healing_stage", document.getElementById("healingStage").value);
+      fd.append("injury_mechanism", document.getElementById("injuryMechanism").value);
+      fd.append("pain_score", painScore.value);
+      fd.append("symptoms", symptoms);
+      fd.append("red_flags", redFlags);
+      fd.append("patient_history", document.getElementById("patientHistory").value);
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Analyzing...";
+
+      try {
+        const res = await fetch("/api/predict", { method: "POST", body: fd });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Prediction failed");
+
+        const banner = document.getElementById("verdictBanner");
+        banner.className = "verdict-banner " + (
+          data.clinical.urgent_red_flag || (data.abnormality.flagged && data.fracture.flagged)
+            ? "danger"
+            : (data.abnormality.flagged || data.fracture.flagged ? "warn" : "ok")
+        );
+        document.getElementById("verdictTitle").textContent = data.verdict_label;
+        document.getElementById("verdictText").textContent = data.verdict_text;
+
+        document.getElementById("abProb").textContent =
+          `${(data.abnormality.probability * 100).toFixed(1)}% (${data.abnormality.flagged ? "Flagged" : "Normal"})`;
+        document.getElementById("fxBoxes").textContent =
+          data.fracture.box_count > 0
+            ? `${data.fracture.box_count} (max ${(data.fracture.max_confidence * 100).toFixed(0)}%)`
+            : "0";
+        document.getElementById("overlapVal").textContent =
+          data.fracture.box_count > 0 ? `${(data.overlap * 100).toFixed(1)}%` : "N/A";
+
+        currentImages = data.images;
+        resultImg.src = currentImages[activeView];
+        resultImg.style.display = "block";
+        placeholderText.style.display = "none";
+
+        const c = data.clinical;
+        const safetyEl = document.getElementById("safetyAlert");
+        if (c.safety_alert) {
+          safetyEl.textContent = c.safety_alert;
+          safetyEl.style.display = "block";
+        } else {
+          safetyEl.style.display = "none";
+        }
+
+        document.getElementById("kbMeta").textContent =
+          `Condition: ${c.condition.name} | Stage: ${c.stage_name}` +
+          (c.condition.evidence?.source ? ` | Source: ${c.condition.evidence.source}` : "");
+
+        const tList = document.getElementById("treatmentList");
+        tList.innerHTML = "";
+        (c.treatment_suggestions || []).forEach((t) => {
+          const li = document.createElement("li");
+          li.textContent = t;
+          tList.appendChild(li);
+        });
+
+        const exList = document.getElementById("exerciseList");
+        exList.innerHTML = "";
+        if (!c.exercises || c.exercises.length === 0) {
+          exList.innerHTML = `<div style="font-size:0.88rem; color:var(--muted);">No active exercises prescribed at this stage / safety gate.</div>`;
+        } else {
+          c.exercises.forEach((ex) => {
+            const div = document.createElement("div");
+            div.style.cssText = "background:var(--panel-alt); border:1px solid var(--border); border-radius:8px; padding:10px 12px;";
+            div.innerHTML = `<strong>${ex.name}</strong> <span style="color:var(--accent); font-size:0.82rem;">(${ex.dosage})</span>
+              <div style="font-size:0.88rem; margin-top:4px;">${ex.instruction}</div>
+              <div style="font-size:0.8rem; color:var(--muted); margin-top:2px;">Precaution: ${ex.precaution}</div>`;
+            exList.appendChild(div);
+          });
+        }
+
+        const rList = document.getElementById("restrictionList");
+        rList.innerHTML = "";
+        (c.restrictions || []).forEach((r) => {
+          const li = document.createElement("li");
+          li.textContent = r;
+          rList.appendChild(li);
+        });
+        if (c.reassessment_criteria) {
+          const li = document.createElement("li");
+          li.innerHTML = `<strong>Reassessment:</strong> ${c.reassessment_criteria}`;
+          rList.appendChild(li);
+        }
+
+        const list = document.getElementById("guidanceList");
+        list.innerHTML = "";
+        (c.recommendations || []).forEach((rec) => {
+          const li = document.createElement("li");
+          li.textContent = rec;
+          list.appendChild(li);
+        });
+        if (c.condition.differential_considerations?.length) {
+          const li = document.createElement("li");
+          li.innerHTML = `<strong>Differentials:</strong> ${c.condition.differential_considerations.join("; ")}`;
+          list.appendChild(li);
+        }
+
+        document.getElementById("kbDisclaimer").textContent = c.disclaimer || "";
+        document.getElementById("clinicalSection").style.display = "block";
+      } catch (err) {
+        alert("Error: " + err.message);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Analyze X-Ray & Patient Details";
+      }
+    });
+
+    checkHealth();
+  </script>
+</body>
+</html>

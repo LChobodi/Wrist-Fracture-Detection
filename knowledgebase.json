@@ -1,0 +1,318 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "purpose": "Comprehensive Source-Linked Clinical Decision Support & Physiotherapy Rehabilitation Knowledge Base for Wrist and Hand Disorders",
+    "disclaimer": "For educational decision support only; does not replace clinical judgement. Have a qualified clinician or physiotherapist review all recommendations before patient use.",
+    "governance": {
+      "approval_status": "Curated from Open-Access Global Guidelines (Pending Local Clinician/Physiotherapist Adjudication)",
+      "review_date": "2026-12-17",
+      "sources_indexed": [
+        "NICE NG38: Fractures (non-complex): assessment and management",
+        "BOAST: Management of Scaphoid & Metacarpal Fractures",
+        "JOSPT: Wrist & Hand / Carpal Tunnel Syndrome Clinical Practice Guidelines",
+        "Cochrane Database of Systematic Reviews: Distal Radial Fractures & CTS Rehabilitation"
+      ]
+    }
+  },
+  "conditions": [
+    {
+      "id": "distal_radius_fracture",
+      "name": "Distal Radius / Ulna Fracture",
+      "scope": "Acute or healing fracture of the distal radius, ulna, or both (Colles, Smith, Barton, or pediatric buckle/torus).",
+      "differential_considerations": [
+        "Distal radius fracture (Colles / Smith / intra-articular)",
+        "Ulnar styloid fracture",
+        "Distal radioulnar joint (DRUJ) instability",
+        "Occult scaphoid fracture if radial-sided tenderness"
+      ],
+      "evidence": {
+        "source": "NICE NG38 & Cochrane Review (Handoll & Elliott, Rehabilitation for distal radial fractures in adults)",
+        "url": "https://www.nice.org.uk/guidance/ng38",
+        "evidence_strength": "Moderate-High",
+        "review_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "scaphoid_fracture",
+      "name": "Scaphoid / Carpal Fracture",
+      "scope": "Suspected or confirmed scaphoid or carpal bone fracture; high risk of non-union or avascular necrosis if missed.",
+      "differential_considerations": [
+        "Scaphoid waist or proximal pole fracture",
+        "Scapholunate ligament dissociation",
+        "Radial styloid fracture",
+        "Trapezium fracture"
+      ],
+      "evidence": {
+        "source": "NICE NG38 & BOAST Scaphoid Fracture Standards",
+        "url": "https://www.boa.ac.uk/standards-guidance/boast.html",
+        "evidence_strength": "Moderate-High",
+        "review_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "metacarpal_fracture",
+      "name": "Metacarpal / Hand Bone Fracture",
+      "scope": "Fracture of the 1st–5th metacarpal (e.g., Boxer's fracture of 5th metacarpal neck, Bennett/Rolando thumb base).",
+      "differential_considerations": [
+        "5th metacarpal neck (Boxer's) fracture",
+        "Malrotation or scissoring deformity",
+        "1st metacarpal base (Bennett / Rolando) fracture",
+        "Carpometacarpal (CMC) joint dislocation"
+      ],
+      "evidence": {
+        "source": "BSSH / BOAST Hand Trauma Guidelines",
+        "url": "https://www.bssh.ac.uk/",
+        "evidence_strength": "Moderate",
+        "review_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "soft_tissue_sprain",
+      "name": "Wrist Sprain / TFCC Injury",
+      "scope": "Ligamentous sprain or Triangular Fibrocartilage Complex (TFCC) injury without displaced fracture.",
+      "differential_considerations": [
+        "TFCC tear (ulnar-sided wrist pain)",
+        "Scapholunate ligament sprain",
+        "Occult scaphoid fracture (re-image in 10–14 days if snuffbox tenderness persists)"
+      ],
+      "evidence": {
+        "source": "JOSPT Wrist & Hand Clinical Practice Guidelines",
+        "url": "https://www.jospt.org/",
+        "evidence_strength": "Moderate",
+        "review_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "carpal_tunnel_syndrome",
+      "name": "Carpal Tunnel Syndrome (CTS)",
+      "scope": "Median nerve compression at the wrist causing paresthesia, nocturnal pain, or thenar weakness.",
+      "differential_considerations": [
+        "Cervical radiculopathy (C6–C7)",
+        "Pronator teres syndrome",
+        "Diabetic or peripheral neuropathy"
+      ],
+      "evidence": {
+        "source": "JOSPT Carpal Tunnel Syndrome CPG (Erickson et al.) & Cochrane Review",
+        "url": "https://www.jospt.org/doi/10.2519/jospt.2019.0301",
+        "evidence_strength": "High",
+        "review_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "de_quervains_tenosynovitis",
+      "name": "De Quervain's Tenosynovitis",
+      "scope": "Stenosing tenosynovitis of the first dorsal compartment (APL and EPB tendons) at the radial styloid.",
+      "differential_considerations": [
+        "1st CMC (thumb base) osteoarthritis",
+        "Intersection syndrome",
+        "Wartenberg's syndrome (superficial radial nerve)"
+      ],
+      "evidence": {
+        "source": "JOSPT / EULAR Hand & Wrist Tendinopathy Guidance",
+        "url": "https://www.jospt.org/",
+        "evidence_strength": "Moderate",
+        "review_date": "2026-12-17"
+      }
+    }
+  ],
+  "safety_rules": [
+    {
+      "id": "red_flag_urgent_referral",
+      "trigger": "Any red-flag symptom reported (numbness/tingling, pale or cold fingers, open wound, cannot move fingers)",
+      "urgency": "URGENT",
+      "blocked_output": true,
+      "approved_referral_response": "URGENT SAFETY GATE: Red-flag neurovascular or open-injury symptoms detected. Physiotherapy exercises are BLOCKED. Refer immediately to Emergency Department / Orthopaedic Trauma for neurovascular assessment and urgent management."
+    },
+    {
+      "id": "acute_unimmobilized_fracture",
+      "trigger": "Imaging flags fracture/abnormality AND healing stage is '0. Not treated yet'",
+      "urgency": "HIGH",
+      "blocked_output": true,
+      "approved_referral_response": "ACUTE PHASE: Radiographic abnormality/fracture flagged prior to clinical immobilization. Active wrist exercises are BLOCKED. Immobilize in a neutral splint, elevate, and obtain urgent clinician/orthopaedic review."
+    }
+  ],
+  "rehabilitation_pathways": {
+    "0. Not treated yet": {
+      "stage_name": "Stage 0: Acute / Pre-Treatment",
+      "eligibility": "Awaiting initial orthopaedic or emergency assessment.",
+      "goals": [
+        "Protect the injured wrist/hand and prevent secondary displacement",
+        "Control acute pain and swelling",
+        "Screen for neurovascular compromise"
+      ],
+      "restrictions": [
+        "No active wrist range-of-motion or loading exercises",
+        "Avoid lifting, pushing, or weight-bearing through the hand"
+      ],
+      "treatment_suggestions": [
+        "Immobilize wrist in a neutral resting splint or backslab (NICE NG38).",
+        "Elevate hand above heart level for the first 48–72 hours to reduce edema.",
+        "Arrange prompt clinical and radiographic review."
+      ],
+      "reassessment_criteria": "Reassess neurovascular status (capillary refill, sensation, finger motion) and confirm definitive diagnosis before starting Stage 1.",
+      "exercises": []
+    },
+    "1. In a cast or fixed splint": {
+      "stage_name": "Stage 1: Immobilization Phase",
+      "eligibility": "Confirmed stable or reduced fracture/injury immobilized in cast or splint.",
+      "goals": [
+        "Maintain mobility of uninvolved joints (fingers, thumb, elbow, shoulder)",
+        "Minimize swelling and stiffness",
+        "Prevent Complex Regional Pain Syndrome (CRPS)"
+      ],
+      "restrictions": [
+        "Do not remove cast/splint unless instructed by clinician",
+        "No wrist movement or gripping heavy objects"
+      ],
+      "treatment_suggestions": [
+        "Keep cast/splint clean, dry, and intact; monitor for tightness or skin irritation.",
+        "Perform gentle active motion of all free joints every 2–3 hours (Cochrane / NICE NG38).",
+        "Elevate arm when resting."
+      ],
+      "reassessment_criteria": "Follow-up X-ray and clinical union check (typically 4–6 weeks) before transitioning to Stage 2.",
+      "exercises": [
+        {
+          "name": "Finger Bends (Tendon Gliding)",
+          "instruction": "Make a gentle fist with the free fingers, then straighten them fully.",
+          "dosage": "10 repetitions, every 2–3 hours",
+          "precaution": "Stop if sharp pain or numbness occurs."
+        },
+        {
+          "name": "Finger Spreads",
+          "instruction": "Spread the free fingers apart as far as comfortable, then bring them together.",
+          "dosage": "10 repetitions, every 2–3 hours",
+          "precaution": "Keep movements smooth and pain-free."
+        },
+        {
+          "name": "Elbow Bends",
+          "instruction": "Bend and straighten the elbow fully, if the cast leaves the elbow free.",
+          "dosage": "10 repetitions, 3–4 times daily",
+          "precaution": "Avoid twisting the forearm if restricted."
+        },
+        {
+          "name": "Shoulder Raises",
+          "instruction": "Raise the arm forward and overhead as far as comfortable, then lower slowly.",
+          "dosage": "10 repetitions, 3–4 times daily",
+          "precaution": "Prevent shoulder stiffness during immobilization."
+        }
+      ]
+    },
+    "2. Cleared to start moving the wrist": {
+      "stage_name": "Stage 2: Early Mobilization",
+      "eligibility": "Clinician-cleared for gentle active wrist motion (cast removed or removable splint).",
+      "goals": [
+        "Restore pain-free active wrist flexion, extension, and forearm rotation",
+        "Gradually reintroduce light daily activities"
+      ],
+      "restrictions": [
+        "No passive forcing or heavy stretching",
+        "No lifting > 1–2 kg or weight-bearing through the wrist"
+      ],
+      "treatment_suggestions": [
+        "Use a removable splint between exercise sessions or in crowds for protection.",
+        "Apply warm water soak (10 min) before gentle exercises if stiff, or ice after if swollen."
+      ],
+      "reassessment_criteria": "Progress to Stage 3 once active ROM is >50% of unaffected side with minimal pain.",
+      "exercises": [
+        {
+          "name": "Wrist Up and Down (Flexion/Extension)",
+          "instruction": "Rest forearm on a table with hand over the edge. Slowly lift hand up, then lower it down.",
+          "dosage": "10 repetitions, 3–4 times daily",
+          "precaution": "Move only within comfortable range."
+        },
+        {
+          "name": "Wrist Side to Side (Radial/Ulnar Deviation)",
+          "instruction": "Place palm flat on a table. Slide hand toward the thumb, then toward the little finger.",
+          "dosage": "10 repetitions, 3–4 times daily",
+          "precaution": "Keep forearm still on the table."
+        },
+        {
+          "name": "Palm Up, Palm Down (Pronation/Supination)",
+          "instruction": "Keep elbow tucked at your side bent to 90 degrees. Slowly turn palm up, then down.",
+          "dosage": "10 repetitions, 3–4 times daily",
+          "precaution": "Do not compensate by tilting the shoulder."
+        },
+        {
+          "name": "Light Daily Use",
+          "instruction": "Use the hand for light eating, washing, and dressing.",
+          "dosage": "Throughout the day",
+          "precaution": "No heavy lifting or forceful gripping."
+        }
+      ]
+    },
+    "3. Cleared to stretch": {
+      "stage_name": "Stage 3: Stretching & Range-of-Motion",
+      "eligibility": "Adequate bone/soft-tissue healing confirmed; cleared for gentle passive/assisted stretching.",
+      "goals": [
+        "Maximize wrist flexion, extension, and supination/pronation range",
+        "Reduce residual joint capsule tightness"
+      ],
+      "restrictions": [
+        "Avoid bouncing or sharp joint pain during stretches",
+        "Avoid high-impact sports"
+      ],
+      "treatment_suggestions": [
+        "Perform gentle sustained holds (10–15 seconds) rather than jerky movements.",
+        "Continue weaning off protective splint during low-risk activities."
+      ],
+      "reassessment_criteria": "Progress to Stage 4 when ROM is near-functional and pain-free.",
+      "exercises": [
+        {
+          "name": "Prayer Stretch",
+          "instruction": "Press palms together in front of chest. Slowly lower hands toward waist until a gentle stretch is felt.",
+          "dosage": "Hold 10 seconds, 5 repetitions, 3 times daily",
+          "precaution": "Stop before sharp pain."
+        },
+        {
+          "name": "Reverse Prayer Stretch",
+          "instruction": "Place backs of hands together in front of chest. Gently raise elbows until a mild stretch is felt.",
+          "dosage": "Hold 10 seconds, 5 repetitions, 3 times daily",
+          "precaution": "Keep shoulders relaxed."
+        },
+        {
+          "name": "Assisted Forearm Rotation",
+          "instruction": "With elbow at side, use the other hand to gently assist turning palm up, then palm down.",
+          "dosage": "Hold 10 seconds, 5 repetitions, 3 times daily",
+          "precaution": "Never force rotation."
+        }
+      ]
+    },
+    "4. Healed and cleared to strengthen": {
+      "stage_name": "Stage 4: Strengthening & Return to Function",
+      "eligibility": "Clinical and radiographic union confirmed; cleared for progressive resistance.",
+      "goals": [
+        "Restore grip strength and wrist muscle endurance",
+        "Return to work, hobbies, and sport safely"
+      ],
+      "restrictions": [
+        "Progress resistance gradually (start with 0.5–1 kg)",
+        "Stop if swelling or next-day aching increases"
+      ],
+      "treatment_suggestions": [
+        "Combine grip strengthening with controlled wrist curls and eccentric lowering.",
+        "Gradually reintroduce weight-bearing (e.g., wall push-ups before floor push-ups)."
+      ],
+      "reassessment_criteria": "Discharge or sport-specific clearance when grip strength is >=85–90% of contralateral side.",
+      "exercises": [
+        {
+          "name": "Soft Putty / Sponge Squeeze",
+          "instruction": "Squeeze a soft therapy ball or putty steadily, hold 3 seconds, then release.",
+          "dosage": "10–15 repetitions, 2–3 times daily",
+          "precaution": "Avoid excessive thumb-base pain."
+        },
+        {
+          "name": "Resisted Wrist Curls (Flexion & Extension)",
+          "instruction": "Forearm supported on table holding a 0.5–1 kg weight. Slowly curl wrist up and lower with control.",
+          "dosage": "2 sets of 10–12 repetitions, once daily",
+          "precaution": "Increase weight only when 12 reps are pain-free."
+        },
+        {
+          "name": "Towel Twist",
+          "instruction": "Hold a rolled towel with both hands and gently wring it in alternating directions.",
+          "dosage": "10 repetitions each way, once daily",
+          "precaution": "Keep movements controlled."
+        }
+      ]
+    }
+  }
+}

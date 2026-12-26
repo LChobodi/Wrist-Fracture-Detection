@@ -1,0 +1,1108 @@
+{
+  "rules": [
+    {
+      "id": "DR-EX-01",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        1
+      ],
+      "name": "Supported fist curl",
+      "text": "Elbow on a table, wrist straight. Curl the fingers (not the thumb) into a fist, helping gently with the other hand, then straighten.",
+      "dose": "4 times a day",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "In the cast or splint",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-02",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        1
+      ],
+      "name": "Elbow bend",
+      "text": "Arm out of the sling, support it with the other hand. Bend the elbow while turning the palm toward the shoulder, then lower.",
+      "dose": "4 times a day",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "In the cast or splint",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-03",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        1
+      ],
+      "name": "Palm rotation",
+      "text": "Elbow close to the side. Turn the palm down, then up, using your own muscle power.",
+      "dose": "4 times a day",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "In the cast or splint",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-04",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        1
+      ],
+      "name": "Stick-assisted arm raise",
+      "text": "Hold a stick in both hands. Let the uninjured arm lift the injured arm up toward the ceiling, then lower.",
+      "dose": "4 times a day",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "In the cast or splint",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-05",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "Wrist lift with fist",
+      "text": "Forearm on a table, palm down, wrist over the edge. Lift the hand while making a fist, then return.",
+      "dose": "10 times, 3-4 times a day",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "After cast or splint removal",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-06",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "Wrist bend along table",
+      "text": "Forearm and wrist flat on the table, palm down. Slowly bend the wrist away from the body, then return.",
+      "dose": "10 times, 3-4 times a day",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "After cast or splint removal",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-07",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "Palm rotation",
+      "text": "Elbow at the side. Turn the palm down, then up.",
+      "dose": "10 times, 3-4 times a day",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "After cast or splint removal",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-08",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "Wrist side to side",
+      "text": "Hand resting on a table. Slide it toward the little finger, then toward the thumb.",
+      "dose": "10 times, 3-4 times a day",
+      "evidence": {
+        "source": "Calderdale and Huddersfield NHS FT, Wrist and hand fracture, csph0014a v5",
+        "url": "https://plr.cht.nhs.uk/download/1196/Wrist%20and%20Hand%20Fracture%20A%20guide%20to%20help%20you%20recover%20A4",
+        "page": "Exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-09",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "Thumb to little finger",
+      "text": "Touch the thumb to the base of the little finger, then return.",
+      "dose": "10 times, 3-4 times a day",
+      "evidence": {
+        "source": "Calderdale and Huddersfield NHS FT, Wrist and hand fracture, csph0014a v5",
+        "url": "https://plr.cht.nhs.uk/download/1196/Wrist%20and%20Hand%20Fracture%20A%20guide%20to%20help%20you%20recover%20A4",
+        "page": "Exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-10",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        3,
+        4
+      ],
+      "name": "Prayer stretch",
+      "text": "Palms pressed together, lift the elbows until you feel a stretch. Release slowly.",
+      "dose": "Hold a few seconds; 10 times, 3-4 times a day",
+      "evidence": {
+        "source": "Calderdale and Huddersfield NHS FT, Wrist and hand fracture, csph0014a v5",
+        "url": "https://plr.cht.nhs.uk/download/1196/Wrist%20and%20Hand%20Fracture%20A%20guide%20to%20help%20you%20recover%20A4",
+        "page": "Exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-11",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        4
+      ],
+      "name": "Grip with resistance",
+      "text": "Once a full fist is comfortable, squeeze a stress ball, putty or dough.",
+      "dose": "Until the muscles tire",
+      "evidence": {
+        "source": "Calderdale and Huddersfield NHS FT, Wrist and hand fracture, csph0014a v5",
+        "url": "https://plr.cht.nhs.uk/download/1196/Wrist%20and%20Hand%20Fracture%20A%20guide%20to%20help%20you%20recover%20A4",
+        "page": "Exercises and strengthening",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-EX-12",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "exercise",
+      "stages": [
+        4
+      ],
+      "name": "Towel wring",
+      "text": "Wring a towel or dishcloth.",
+      "dose": "Until the muscles feel achy",
+      "evidence": {
+        "source": "Calderdale and Huddersfield NHS FT, Wrist and hand fracture, csph0014a v5",
+        "url": "https://plr.cht.nhs.uk/download/1196/Wrist%20and%20Hand%20Fracture%20A%20guide%20to%20help%20you%20recover%20A4",
+        "page": "Strengthening",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-01",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        1
+      ],
+      "name": "",
+      "text": "Keep the hand raised above heart level for swelling, keep the cast dry, and avoid resting the arm completely.",
+      "dose": "",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "Precautions",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-02",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        1
+      ],
+      "name": "",
+      "text": "Arrange a review if a full fist is still not possible after 2 weeks of exercises in the cast.",
+      "dose": "",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "When to seek help",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-03",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "After surgical repair: early active hand, wrist and shoulder movement with light daily activity, within the first 3 weeks, as the treating team allows.",
+      "dose": "",
+      "evidence": {
+        "source": "Mehta et al. 2024, Distal Radius Fracture Rehabilitation CPG, JOSPT 54(9)",
+        "url": "https://www.orthopt.org/uploads/content_files/files/mehta_et_al_2024_distal_radius_fracture_rehabilitation.pdf",
+        "page": "Summary of recommendations, p. CPG2",
+        "grade": "A"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-04",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "In stable, uncomplicated fractures a therapist may start submaximal progressive strengthening early (2 weeks after surgery, or during week 2 of casting). This needs clinician clearance.",
+      "dose": "",
+      "evidence": {
+        "source": "Mehta et al. 2024, Distal Radius Fracture Rehabilitation CPG, JOSPT 54(9)",
+        "url": "https://www.orthopt.org/uploads/content_files/files/mehta_et_al_2024_distal_radius_fracture_rehabilitation.pdf",
+        "page": "Summary of recommendations, p. CPG2",
+        "grade": "B"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-05",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "The home exercise programme should be taught primarily by a physiotherapist or occupational therapist.",
+      "dose": "",
+      "evidence": {
+        "source": "Mehta et al. 2024, Distal Radius Fracture Rehabilitation CPG, JOSPT 54(9)",
+        "url": "https://www.orthopt.org/uploads/content_files/files/mehta_et_al_2024_distal_radius_fracture_rehabilitation.pdf",
+        "page": "Summary of recommendations, p. CPG2",
+        "grade": "A"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-06",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "Patients aged 60 or over, or with complications or comorbidities, should have supervised therapy at least weekly plus a home programme.",
+      "dose": "",
+      "evidence": {
+        "source": "Mehta et al. 2024, Distal Radius Fracture Rehabilitation CPG, JOSPT 54(9)",
+        "url": "https://www.orthopt.org/uploads/content_files/files/mehta_et_al_2024_distal_radius_fracture_rehabilitation.pdf",
+        "page": "Summary of recommendations, p. CPG2",
+        "grade": "B"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-07",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "",
+      "text": "For swelling, a therapist can combine elevation, compression, manual lymph drainage and home exercises.",
+      "dose": "",
+      "evidence": {
+        "source": "Mehta et al. 2024, Distal Radius Fracture Rehabilitation CPG, JOSPT 54(9)",
+        "url": "https://www.orthopt.org/uploads/content_files/files/mehta_et_al_2024_distal_radius_fracture_rehabilitation.pdf",
+        "page": "Summary of recommendations, p. CPG3",
+        "grade": "C"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-08",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "",
+      "text": "Manual therapy (mobilisation, sustained stretching) by a therapist, according to tolerance and fracture stability.",
+      "dose": "",
+      "evidence": {
+        "source": "Mehta et al. 2024, Distal Radius Fracture Rehabilitation CPG, JOSPT 54(9)",
+        "url": "https://www.orthopt.org/uploads/content_files/files/mehta_et_al_2024_distal_radius_fracture_rehabilitation.pdf",
+        "page": "Summary of recommendations, p. CPG3",
+        "grade": "B"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-09",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        4
+      ],
+      "name": "",
+      "text": "Progressive resistance exercise, matched to the fracture type and stability.",
+      "dose": "",
+      "evidence": {
+        "source": "Mehta et al. 2024, Distal Radius Fracture Rehabilitation CPG, JOSPT 54(9)",
+        "url": "https://www.orthopt.org/uploads/content_files/files/mehta_et_al_2024_distal_radius_fracture_rehabilitation.pdf",
+        "page": "Summary of recommendations, p. CPG3",
+        "grade": "B"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-10",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "",
+      "text": "Do not force movements. If symptoms stay worse for more than 2 hours after exercising, do fewer repetitions and build up slowly.",
+      "dose": "",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "Precautions",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-11",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "",
+      "text": "No lifting or weight-bearing through the wrist for at least 6 weeks after the fracture, then build up as comfort allows.",
+      "dose": "",
+      "evidence": {
+        "source": "Calderdale and Huddersfield NHS FT, Wrist and hand fracture, csph0014a v5",
+        "url": "https://plr.cht.nhs.uk/download/1196/Wrist%20and%20Hand%20Fracture%20A%20guide%20to%20help%20you%20recover%20A4",
+        "page": "Precautions",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "DR-AD-12",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "distal_radius_adult",
+      "type": "advice",
+      "stages": [
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "Avoid heavy manual work and full-contact sport for at least 6 weeks, and until full movement and strength return.",
+      "dose": "",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Distal Radius Fracture, HEY1288/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-distal-radius-fracture/",
+        "page": "Timing",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-EX-01",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "exercise",
+      "stages": [
+        1
+      ],
+      "name": "Finger and free-joint movement",
+      "text": "Keep the fingers and any joints not held by the cast moving.",
+      "dose": "Regularly through the day",
+      "evidence": {
+        "source": "Frimley Health NHS FT, Scaphoid Fracture",
+        "url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/scaphoid-fracture",
+        "page": "Advice while in a cast",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-EX-02",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "exercise",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "Wrist flexion and extension",
+      "text": "Bend the knuckles as you lift the wrist, then let the fingers relax straight as you bend the wrist down.",
+      "dose": "10 times, 4 times a day",
+      "evidence": {
+        "source": "Frimley Health NHS FT, Scaphoid Fracture",
+        "url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/scaphoid-fracture",
+        "page": "Therapy exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-EX-03",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "exercise",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "Thumb opposition",
+      "text": "Touch the thumb to each fingertip in turn, then to the base of the little finger.",
+      "dose": "10 times, 4 times a day",
+      "evidence": {
+        "source": "Frimley Health NHS FT, Scaphoid Fracture",
+        "url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/scaphoid-fracture",
+        "page": "Therapy exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-AD-01",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "advice",
+      "stages": [
+        1
+      ],
+      "name": "",
+      "text": "A cast is usually worn for 5-6 weeks. If healing is a concern it may be extended or changed to a hand therapy splint.",
+      "dose": "",
+      "evidence": {
+        "source": "Frimley Health NHS FT, Scaphoid Fracture",
+        "url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/scaphoid-fracture",
+        "page": "Immobilisation",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-AD-02",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "name": "",
+      "text": "No heavy lifting, contact sport or weight-bearing through the hand and wrist for at least 8 weeks.",
+      "dose": "",
+      "evidence": {
+        "source": "Frimley Health NHS FT, Scaphoid Fracture",
+        "url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/scaphoid-fracture",
+        "page": "Restrictions",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-AD-03",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "advice",
+      "stages": [
+        2,
+        3
+      ],
+      "name": "",
+      "text": "If the hand aches for more than 30 minutes after exercising, do less next time.",
+      "dose": "",
+      "evidence": {
+        "source": "Frimley Health NHS FT, Scaphoid Fracture",
+        "url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/scaphoid-fracture",
+        "page": "Precautions",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-AD-04",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "advice",
+      "stages": [
+        4
+      ],
+      "name": "",
+      "text": "No standard home strengthening programme is given by this source. Strengthening should be set by the hand therapist after healing is confirmed.",
+      "dose": "",
+      "evidence": {
+        "source": "Frimley Health NHS FT, Scaphoid Fracture",
+        "url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/scaphoid-fracture",
+        "page": "Therapy after scaphoid fracture",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "SC-AD-05",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "scaphoid_adult",
+      "type": "advice",
+      "stages": [
+        0
+      ],
+      "name": "",
+      "text": "If a scaphoid fracture is suspected, MRI should be considered as first-line imaging after a thorough clinical examination.",
+      "dose": "",
+      "evidence": {
+        "source": "NICE NG38, Fractures (non-complex): assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669",
+        "page": "Recommendation 1.2.3",
+        "grade": "NICE: consider"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "MC-EX-01",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "metacarpal_adult",
+      "type": "exercise",
+      "stages": [
+        2
+      ],
+      "name": "Finger and thumb extension",
+      "text": "Elbow on a table, wrist straight. Straighten and spread the fingers and thumb as wide as possible.",
+      "dose": "Hold 10-20 s; 10 times, every 2-3 hours",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Fracture of metacarpal bone, HEY1289/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-fracture-of-metacarpal-bone/",
+        "page": "Exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "MC-EX-02",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "metacarpal_adult",
+      "type": "exercise",
+      "stages": [
+        2
+      ],
+      "name": "Hook",
+      "text": "Wrist straight. Bend the fingers and thumb at the small joints.",
+      "dose": "Hold 10-20 s; 10 times, every 2-3 hours",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Fracture of metacarpal bone, HEY1289/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-fracture-of-metacarpal-bone/",
+        "page": "Exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "MC-EX-03",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "metacarpal_adult",
+      "type": "exercise",
+      "stages": [
+        2
+      ],
+      "name": "Full fist",
+      "text": "Wrist straight. Make a fist by bending the fingers and knuckles.",
+      "dose": "Hold 10-20 s; 10 times, every 2-3 hours",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Fracture of metacarpal bone, HEY1289/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-fracture-of-metacarpal-bone/",
+        "page": "Exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "MC-EX-04",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "metacarpal_adult",
+      "type": "exercise",
+      "stages": [
+        2
+      ],
+      "name": "Opposition",
+      "text": "Touch the thumb tip to the little finger tip, then slide it down the little finger.",
+      "dose": "Hold 10-20 s; 10 times, every 2-3 hours",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Fracture of metacarpal bone, HEY1289/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-fracture-of-metacarpal-bone/",
+        "page": "Exercises",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "MC-AD-01",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "metacarpal_adult",
+      "type": "advice",
+      "stages": [
+        1,
+        2
+      ],
+      "name": "",
+      "text": "Strapping or a splint is typically used for 3 weeks. Do not rest the hand completely.",
+      "dose": "",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Fracture of metacarpal bone, HEY1289/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-fracture-of-metacarpal-bone/",
+        "page": "Timeline and advice",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "MC-AD-02",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "metacarpal_adult",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "name": "",
+      "text": "Refer back if a finger or the thumb looks angled or rotated, or if a full fist is not possible at 3 weeks or after cast removal.",
+      "dose": "",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Fracture of metacarpal bone, HEY1289/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-fracture-of-metacarpal-bone/",
+        "page": "When to seek help",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "MC-AD-03",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "metacarpal_adult",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "name": "",
+      "text": "Avoid heavy manual work until 6 weeks after injury, and full-contact sport for at least 6 weeks.",
+      "dose": "",
+      "evidence": {
+        "source": "Hull University Teaching Hospitals NHS Trust, Fracture of metacarpal bone, HEY1289/2025",
+        "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-fracture-of-metacarpal-bone/",
+        "page": "Work and sport",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "BU-AD-01",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "buckle_child",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "Do not use a rigid cast for a torus fracture of the distal radius.",
+      "dose": "",
+      "evidence": {
+        "source": "NICE NG38, Fractures (non-complex): assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669",
+        "page": "Recommendation 1.3.3",
+        "grade": "NICE: do not use"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "BU-AD-02",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "buckle_child",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "The child can usually be discharged after the first assessment. Further review is not usually needed.",
+      "dose": "",
+      "evidence": {
+        "source": "NICE NG38, Fractures (non-complex): assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669",
+        "page": "Recommendation 1.3.4",
+        "grade": "NICE: recommended"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "BU-AD-03",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "buckle_child",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "Wear the splint for 3 weeks from the injury, taking it off only to bathe or shower.",
+      "dose": "",
+      "evidence": {
+        "source": "Chelsea and Westminster Hospital NHS FT, Buckle fractures in children",
+        "url": "https://www.chelwest.nhs.uk/your-visit/patient-leaflets/medicine-services/buckle-fractures-in-children",
+        "page": "Treatment",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "BU-AD-04",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "buckle_child",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "No rough-and-tumble play or sport for one more week after the splint comes off. No specific exercises are prescribed; mild stiffness at first is expected.",
+      "dose": "",
+      "evidence": {
+        "source": "Chelsea and Westminster Hospital NHS FT, Buckle fractures in children",
+        "url": "https://www.chelwest.nhs.uk/your-visit/patient-leaflets/medicine-services/buckle-fractures-in-children",
+        "page": "After splint removal",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "BU-AD-05",
+      "version": "2.0",
+      "status": "draft",
+      "condition": "buckle_child",
+      "type": "advice",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "",
+      "text": "Return to the hospital if the wrist is still very painful or swollen at 3 weeks, or the child will not use the wrist, hand or fingers within 2-3 days of splint removal.",
+      "dose": "",
+      "evidence": {
+        "source": "Chelsea and Westminster Hospital NHS FT, Buckle fractures in children",
+        "url": "https://www.chelwest.nhs.uk/your-visit/patient-leaflets/medicine-services/buckle-fractures-in-children",
+        "page": "When to seek help",
+        "grade": "NHS patient guidance"
+      },
+      "review": {
+        "doctor": "",
+        "physio": "",
+        "date": ""
+      }
+    }
+  ]
+}
